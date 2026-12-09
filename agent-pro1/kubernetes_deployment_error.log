@@ -1,0 +1,33 @@
+2026-04-04T10:12:11Z INFO Starting deployment rollout for service payment-api
+
+2026-04-04T10:12:14Z INFO Pulling image docker.io/company/payment-api:latest
+
+2026-04-04T10:12:18Z ERROR Failed to pull image "docker.io/company/payment-api:latest":
+rpc error: code = Unknown desc = Error response from daemon:
+manifest for docker.io/company/payment-api:latest not found
+
+2026-04-04T10:12:19Z WARNING Back-off pulling image "docker.io/company/payment-api:latest"
+
+2026-04-04T10:12:20Z ERROR ErrImagePull
+
+2026-04-04T10:12:24Z WARNING Failed to create pod sandbox:
+network plugin cni failed to set up pod
+
+2026-04-04T10:12:29Z INFO Pod payment-api-7b58c8d5b6-hj72k scheduled on node worker-node-1
+
+2026-04-04T10:12:33Z ERROR Container payment-api terminated with exit code 1
+
+2026-04-04T10:12:35Z WARNING Back-off restarting failed container
+
+2026-04-04T10:12:40Z ERROR CrashLoopBackOff:
+back-off 5m0s restarting failed container=payment-api pod=payment-api-7b58c8d5b6-hj72k
+
+2026-04-04T10:12:45Z INFO Readiness probe failed:
+Get "http://10.42.1.15:8080/health": dial tcp 10.42.1.15:8080: connect: connection refused
+
+2026-04-04T10:12:50Z WARNING Liveness probe failed:
+HTTP probe failed with statuscode: 500
+
+2026-04-04T10:13:01Z ERROR Deployment payment-api exceeded progress deadline
+
+2026-04-04T10:13:10Z INFO Rolling update paused due to pod failures
