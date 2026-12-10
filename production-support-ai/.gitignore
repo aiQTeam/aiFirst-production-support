@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Generated outputs and potentially sensitive data
+reports/*
+!reports/.keep
+test-data/*
+!test-data/historical-incidents/.keep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
