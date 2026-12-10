@@ -2,11 +2,9 @@
 
 This repository is a starter workspace for the Phase 1, CLI-based production incident investigation MVP.
 
-**This scaffold contains project structure and configuration templates only. It does not contain application implementation code.**
-
 ## Requirements
 
-- Python 3.12 or newer
+- Python 3.10 or newer
 - Git
 - Access to an Ollama instance for local LLM development
 - Access to an approved non-production OpenSearch environment for integration testing
